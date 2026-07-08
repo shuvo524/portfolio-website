@@ -1,0 +1,243 @@
+/* reset style */
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+}
+body{
+    background-color: #f1eded;
+}
+img{
+    max-width: 100%;
+}
+
+.common-btn{
+    padding: 6px 15px;
+    background-color: #fd6e0a;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    font-size: 22px;
+    cursor: pointer;
+}
+.outline-btn{
+    padding: 6px 15px;
+    background-color: white;
+    color: #fd6e0a;
+    border-radius: 12px;
+    border: 1px solid #fd6e0a;
+    font-weight: bold;
+    font-size: 22px;
+    cursor: pointer;
+}
+.common-container{
+    max-width: 1200px;
+    margin: auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0px;
+}
+.logo{
+    font-weight: bold;
+    font-size: 32px;
+}
+.logo-r{
+    color: #fd6e0a;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    margin: 15px;
+}
+
+.hero-parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-laft-p1{
+    font-size: 20px;
+    font-weight: 600;
+}
+.hero-laft h2{
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.hero-left-btn-parent{
+    margin-top: 15px;
+}
+.hero-root{
+    background-color: #fff8f3;
+}
+
+/* hero section end  */
+.about-container{
+    margin: 70px auto;
+    background-color: #FFF8F3;
+    text-align: center;
+    border-radius: 5px;
+    padding: 75px;
+}
+.about-container h3{
+    font-weight: bold;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+.about-container p{
+
+}
+.about-parent-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 35px;
+}
+.about-parent-box div h2{
+    font-size: 16px;
+}
+
+/* What I Do Start  */
+.what-i-do-main-parent{
+    text-align: center;
+    margin: 100px 0px;
+}
+.what-i-do-first-p{
+    font-size: 15px;
+    margin: 10px 0px 50px;
+    padding: 0px 100px;
+}
+.what-i-do-parent-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+}
+.what-i-do-cart{
+    background-color: #ffffff;
+    padding: 20px;
+}
+.what-i-do-img{
+    margin-bottom: 20px;
+}
+.what-i-do-cart h3{
+    margin-bottom: 10px;
+}
+
+/* a summary start  */
+
+.a-summary-first-h2{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.a-summary-parent{
+    display: flex;
+    gap: 25px;
+}
+.my-edu h4, .my-exp h4{
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+.my-edu-box{
+    border-bottom: 1px solid gray;
+    margin-bottom: 30px;
+}
+.my-edu-box h5{
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: gray;
+}
+.my-edu-box h3{
+    margin-bottom: 5px;
+}
+.my-edu-box p{
+    margin-bottom: 10px;
+    color: gray;
+}
+.cv-btn {
+    text-align: center;
+    margin: 30px 0px 160px;
+}
+
+/* gallery section  */
+.amazing-h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.gallery{
+    display: flex;
+    gap: 25px;
+    margin-bottom: 80px;
+}
+.gallery-child{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+}
+.gallery-child img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+footer{
+    background-color: #FFF8F3;
+    height: 480px;
+}
+.footer{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 50px 0px;
+}
+.footer-left h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.footer-left p{
+    margin-bottom: 20px;
+    max-width: 550px;
+}
+.footer-img-icon img{
+    margin-right: 15px;
+}
+.footer-right{
+    text-align: left;
+}
+.footer-right h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.footer-from input{
+    outline: none;
+    border: none;
+    background-color: white;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.footer-from textarea{
+    width: 100%;
+    height: 150px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    padding: 30px;
+}
